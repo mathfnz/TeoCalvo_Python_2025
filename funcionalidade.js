@@ -1,0 +1,1 @@
+Lógica da nova funcionalidade
